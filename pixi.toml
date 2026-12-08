@@ -1,7 +1,7 @@
 [workspace]
 authors = ["DolicaAkelloEgwel <d.akelloegwel@lcc.arts.ac.uk>"]
 channels = ["conda-forge"]
-name = "generative-ai-workshop"
+name = "python-for-local-ai"
 platforms = [
   { platform = "win-64", cuda = "12.4" },
 ]

@@ -18,7 +18,7 @@ style: |
     font-size: 0.75em;
   }
 ---
-# Generative AI with Python
+# Local AI with Python
 
 ---
 # Setup
@@ -69,12 +69,14 @@ https://thispersondoesnotexist.com/
 
 * The Criminal "wins" a round of the game if it fools the Detective with its fakes.
 * The Detective "wins" a round of the game if it spots the fakes.
-* The loser then goes away and tries to improve their _strategy_. The game is repeated for several rounds.
+* The loser then goes away and tries to _improve their strategy_. The game is repeated for several rounds.
 * Hopefully, with enough time, the Criminal learns to create masterpieces that the Detective can't tell apart from the real thing.
-* This is called **convergence.**
+* This outcome is called **convergence.**
 
 ---
 # GAN Challenges
+
+We want both "players" to improve at a similar pace.
 
 If we have a Detective that is far too ahead of the Criminal, or a Criminal who is far too ahead of the Detective, this can lead to a scenario called **convergence failure.**
 
@@ -191,13 +193,7 @@ The knowledge on how to go from complete fog, to less foggy fog, and then to a c
 ---
 # VSCode Setup
 
-- Open Ubuntu
-- Start Visual Studio Code
-- Go to extensions menu (left hand side)
-- Install the WSL extention
-- Open the `generative-ai-workshop` folder as a project
-- Open the file `code/generative-ai.ipynb`
-- Visual Studio Code will ask you to install some additional extensions
+See GitHub page.
 
 ---
 # A Bit About Python Environments
