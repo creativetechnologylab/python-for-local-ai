@@ -1,4 +1,4 @@
-# Generative AI with Python
+# Python for Local AI
 
 ## Overview
 
@@ -21,10 +21,10 @@ Files for a workshop aimed at introducting students to GANs, Diffusion Models, a
 5. Copy and paste the following command then hit ENTER:
 
 ```shell
-git clone https://github.com/creativetechnologylab/generative-ai-workshop.git \
-  && cd generative-ai-workshop \
-  && chmod +x install.sh \
-  && . ./install.sh
+git clone https://github.com/creativetechnologylab/python-for-local-ai.git \
+  && cd python-for-local-ai \
+  && chmod +x wsl-install.sh \
+  && . ./wsl-install.sh
 ```
 
 This should download all the workshop files and create the Python environment we need.
@@ -35,8 +35,8 @@ This should download all the workshop files and create the Python environment we
 2. Go to the Extentions menu
 3. Search for "WSL"
 4. Install the WSL extension
-5. Open the `generative-ai-with-python` folder.
-6. Open the file `code\generative-ai.ipynb`
+5. Open the `python-for-local-ai` folder.
+6. Open the file `code\local-ai.ipynb`
 7. At this stage Visual Studio Code will ask you if you wish to install some extra extensions - say **yes**
 
 ## Basic Terminal Commands
