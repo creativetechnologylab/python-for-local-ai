@@ -20,7 +20,7 @@ ollama pull deepseek-r1:7b
 ollama pull glm4:latest
 ollama list
 
-# Install uv
+# Install pixi
 curl -fsSL https://pixi.sh/install.sh | sh
 source $HOME/.local/bin/env
 
